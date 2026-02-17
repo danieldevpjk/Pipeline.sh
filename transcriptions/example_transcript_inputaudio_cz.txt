@@ -1,0 +1,17 @@
+Digitální technologie zasahují do většiny oblastí našeho života. Při studiu, v práci i v běžné komunikaci používáme zařízení, která zpracovávají a ukládají data. Je užitečné rozlišovat mezi hardwarem a softwarem.
+ Hardware představuje fyzické části, jako je procesor, operační paměť, úložiště, grafická karta a periferní zařízení. Software je nehmotná vrstva, která zahrnuje operační systém, ovladače, aplikace.
+ Příklad z praxe, při nahrávání hlasu mikrofon zachytí zvuk, ovladač převede signál na data, aplikace je uloží do zvukového souboru. Tímto způsobem spolupracují jednotlivé vrstvy, aby vznikl ucelený výsledek.
+ Internet lze chápat jako propojení mnoha sítí. Každé zařízení obvykle obdrží adresu internetového protokolu, která umožní doručení dat správnému příjemci. Dnes se používají dvě hlavní verze adresování.
+ Starší verze 4, označovaná jako IP4, využívá kratší číselný tvar. Novější verze 6, tedy IP6, je rozsáhlejší a řeší nedostatek adres. Nad základním protokolem fungují přenosové služby.
+ Pro spolehlivé doručení se používá protokol TCP, pro rychlé proudové přenosy zvuku a videa se často používá protokol UDP.
+ Při zadání názvu webu v prohlížeči probíhá dotaz do systému doménových jmen, který převádí textový název na číselnou adresu.
+ Šifrovaná komunikace je označena protokolem HTTPS a měla by být upřednostňována z důvodu ochrany dat. Práce se soubory stojí na volbě vhodného formátu.
+ Text může být uložen jako prostý text, jako dokument ve formátu markdown, jako textový dokument kancelářského balíku, nebo jako soubor PDF určený k tiskovému výstupu.
+ Strukturovaná data se často ukládají do tabulky ve formátu CSV, případně do formátu JSON nebo XML.
+ Pro obrázky se volí bezeztrátový formát PNG, anebo ztrátový formát JPG, který šetří místo za cenu lehké ztráty kvality. Moderní alternativou může být formát WebP.
+ U zvuku je pro přesný přepis výhodnější bezeztrátový formát, například WAV nebo FLAC, zatímco MP3 a AAC poskytují kompresi s určitými ztrátami.
+ Pokud sdílíte dokument, který má vypadat stejným způsobem na různých zařízeních, je vhodný formát PDF. Zálohování je klíčové proti ztrátě dat.
+ Doporučuje se pravidlo 3, 2, 1. To znamená mít tři kopie týchž dat, uložené na dvou různých typech médií, ale sponě jednu kopii mimo domácí nebo kancelářskou lokalitu.
+ Praktická podoba může vypadat takto. Originální data jsou v notebooku, první záloha je na externím disku a druhá záloha je umístěna v jiné lokalitě. Zálohování je vhodné pravidelně testovat.
+ Obnova zálohy by měla být vyzkoušena, protože neověřená záloha se v kritické chvíli může ukázat jako nefunkční. Základní pravidla kybernetické bezpečnosti lze shrnout několika kroky.
+ Používejte silná a jedinečná hesla o dostatečné délce. Vhodný je správce hesel, který bezpečně uchovává přístupové údaje. Aktivujte dvoufázové ověřování, ideálně prostřednictvím ověřovací aplikace nebo bezpečnostního klíče.

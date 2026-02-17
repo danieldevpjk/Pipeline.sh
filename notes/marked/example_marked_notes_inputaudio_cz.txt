@@ -1,0 +1,52 @@
+# Informatika 1  
+
+## Základy  
+
+### Digitální technologie a jejich vliv na život  
+- ***Digitální technologie*** zasahují do většiny oblastí našeho života  
+- Při studiu, v práci i v běžné komunikaci používáme zařízení, která zpracovávají a ukládají ***data***  
+
+### Hardware a software – základní rozdíly  
+- Je užitečné rozlišovat mezi ***hardwarem*** a ***softwarem***  
+- ***Hardware*** představuje fyzické části, jako je procesor, operační paměť, úložiště, grafická karta a periferní zařízení  
+- ***Software*** je nehmotná vrstva, která zahrnuje operační systém, ovladače, aplikace  
+
+### Internetové protokoly a adresování  
+- Internet lze chápat jako propojení mnoha sítí  
+- Každé zařízení obvykle obdrží adresu internetového protokolu, která umožní doručení dat správnému příjemci  
+- Dnes se používají dvě hlavní verze adresování  
+- Starší verze 4, označovaná jako ***IP4***, využívá kratší číselný tvar  
+- Novější verze 6, tedy ***IP6***, je rozsáhlejší a řeší nedostatek adres  
+
+### Formáty dat a ukládání (text, obrázky, zvuk)  
+- Práce se ***soubory*** stojí na volbě vhodného formátu  
+- Text může být uložen jako prostý text, jako dokument ve formátu markdown, jako textový dokument kancelářského balíku, nebo jako soubor PDF určený k tiskovému výstupu  
+- Pro obrázky se volí bezeztrátový formát PNG a nebo ztrátový formát JPG, který šetří místo za cenu lehké ztráty kvality  
+- Moderní alternativou může být formát WebP  
+- U zvuku je pro přesný přepis výhodnější bezeztrátový formát, například WAV nebo FLAC  
+- Zatímco MP3 a AAC poskytují kompresi s určitými ztrátami  
+- Pokud sdílíte dokument, který má vypadat stejným způsobem na různých zařízeních, je vhodný ***formát PDF***  
+
+### Zálohování a ochrana dat (pravidlo 3-2-1)  
+- ***Zálohování*** je klíčové proti ztrátě dat  
+- Doporučuje se pravidlo 3, 2, 1. To znamená mít tři kopie týchž dat, uložené na dvou různých typech médií, alespoň jednu kopii mimo domácí nebo kancelářskou lokalitu  
+- Praktická podoba může vypadat takto. Originální data jsou v notebooku, první záloha je na externím disku a druhá záloha je umístěna v jiné lokalitě  
+- ***Zálohování*** je vhodné pravidelně testovat  
+- Obnova zálohy by měla být vyzkoušena, protože neověřená záloha se v kritické chvíli může ukázat jako nefunkční  
+
+### Základy kybernetické bezpečnosti  
+- Základní pravidla kybernetické bezpečnosti lze shrnout několika kroky  
+- Používejte silná a jedinečná hesla o dostatečné délce  
+- Vhodný je správce hesel, který bezpečně uchovává přístupové údaje  
+- Aktivujte dvoufázové ověřování, ideálně prostřednictvím ověřovací aplikace nebo bezpečnostního klíče  
+
+### Strukturovaná data a formáty (CSV, JSON, XML)  
+- Strukturovaná data se často ukládají do tabulky ve formátu ***CSV***, případně do formátu ***JSON*** nebo ***XML***  
+
+### Zvukové a obrázkové formáty (PNG, JPG, WebP)  
+- Pro obrázky se volí bezeztrátový formát PNG a nebo ztrátový formát JPG, který šetří místo za cenu lehké ztráty kvality  
+- Moderní alternativou může být formát WebP  
+- U zvuku je pro přesný přepis výhodnější bezeztrátový formát, například WAV nebo FLAC  
+- Zatímco MP3 a AAC poskytují kompresi s určitými ztrátami
+
+

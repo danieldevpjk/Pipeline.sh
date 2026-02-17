@@ -1,0 +1,47 @@
+# Ekologie 1
+
+## Obnovitelné zdroje energie
+
+### Vývoj a potenciál obnovitelných zdrojů v ČR
+- V posledních letech se problematika ***obnovitelných zdrojů energie*** stala jedním z hlavních témat, o nichž se diskutuje nejen v odborných kruzích, ale i mezi širokou veřejností  
+- Česká republika má v ***obnovitelných zdrojích energie*** značný potenciál, zejména ***solární energii***, ***větrné elektrárny*** a ***biomasy***  
+- Podle údajů Ministerstva průmyslu a obchodu se výroba elektřiny z ***obnovitelných zdrojů*** v posledních deseti letech zvýšila téměř trojnásobně  
+- Výroba elektřiny z ***obnovitelných zdrojů*** stále tvoří méně než 20 % celkové spotřeby  
+
+### Solární energie: rozmach, etické otázky a současná instalace  
+- ***Solární energie*** zažila výrazný rozmach kolem roku 2010, kdy byla podporována štědrými dotacemi  
+- Boom ***solární energie*** vedl k neetickému chování některých investorů a prudkému nárůstu cen elektřiny pro domácnosti  
+- Následná legislativní opatření zpomalila růst výrazně  
+- Dnes se ***solární panely*** instalují na střechy rodinných domů a průmyslových objektů  
+
+### Větrné elektrárny a jejich geografické možnosti  
+- ***Větrné elektrárny*** mají v Česku omezenější možnosti kvůli geografickým a klimatickým podmínkám  
+- Nejvhodnější lokality pro ***větrné elektrárny*** se nacházejí v horských a podhorských oblastech severní Moravy a v některých částech Vysočiny  
+- Instalace ***větrníků*** je v Česku zatím poměrně malá  
+- Účinnost a provozní spolehlivost ***větrných elektráren*** se v posledních letech výrazně zvýšila  
+
+### Biomasa: stabilita, náklady a environmentální dopady  
+- ***Biomasa***, zejména ve formě dřevní štěpky a pelet, je v Česku dlouhodobě stabilním obnovitelným zdrojem  
+- ***Biomasy*** se využívá jak menší lokální teplárny, tak i jednotlivé domácnosti  
+- Výhodou ***biomasy*** je snadná skladovatelnost a relativně nízké investiční náklady  
+- Nevýhodou ***biomasy*** je závislost na dostupnosti suroviny a emisní zátěž spojená se spalováním  
+- Emisní zátěž u ***biomasy*** je výrazně nižší než u uhlí  
+
+### Akumulace energie a legislativní rámce pro bateriová úložiště  
+- ***Akumulace energie***, především prostřednictvím ***bateriových úložišť***, je dalším zajímavým trendem  
+- ***Bateriová úložiště*** mohou vyrovnávat výkyvy v dodávkách elektřiny z obnovitelných zdrojů a přispět ke stabilitě elektrizační soustavy  
+- Český energetický regulační úřad připravuje legislativní rámec pro provozovatele ***akumulace***  
+- Legislativní rámec umožní provozovatelům ***akumulace*** vstoupit do trhu s elektřinou za rovnocenných podmínek  
+
+### Vzdělávání a veřejná osvěta v oblasti obnovitelných zdrojů  
+- ***Vzdělávání*** a osvěta hrají významnou roli v oblasti obnovitelných zdrojů energie  
+- Mnoho lidí nemá dostatek informací o možnostech využití obnovitelných zdrojů energie  
+- Školy, neziskové organizace a obce pořádají semináře, workshopy a osvětové kampaně  
+- Osvětové kampaně mají občany seznámit s přínosy i limity těchto technologií  
+
+### Ekonomické a sociální výhody přechodu na čistou energii  
+- Podle odborníků je budoucnost české energetiky neoddělitelně spjata s postupným přechodem na čistší zdroje energie  
+- Přechod na čistší zdroje energie může přinést ekonomické výhody  
+- Ekonomické výhody zahrnují snížení závislosti na dovozu fosilních paliv a vytváření nových pracovních míst v sektoru ***zelených technologií***  
+- Úspěch přechodu na čistší zdroje energie bude záviset na kombinaci moderních technologií, stabilní legislativy a ochoty veřejnosti tyto změny přijmout
+
